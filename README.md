@@ -1,7 +1,7 @@
 # HostWebsiteViaExecutingScriptViaEc2
 Host Static Website Via Executing Script Via Ec2
 
-
+```bash
 
 #!/bin/bash
 set -e
@@ -190,4 +190,4 @@ EOF
 
 echo "✅ Calculator hosted at: http://$PUBLIC_IP"
 
-
+```
